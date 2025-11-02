@@ -1,0 +1,81 @@
+<header class="app-header" style="display: flex;padding: auto; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+  <div class="header-left" style="flex-shrink: 0;padding-left: 30px;">
+    <img src="Shashi.jpg" alt="Passport Photo" class="passport-photo" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover;" />
+  </div>
+
+  <div class="header-info" style="flex: 1;">
+    <span class="name" style="display: block; font-size: 22px; font-weight: bold; margin-bottom: 10px; padding-left: 50px;">
+      Puchakayala Shashivardhan
+    </span>
+
+    <div class="contact-location" style="margin-bottom: 10px; padding-left: 50px;">
+      <span class="contact" id="contact-number" style="font-size: 16px;">8297060951</span>
+    </div>
+
+    <!-- All Buttons in One Row -->
+    <div class="contact-buttons" style="display: flex; flex-wrap: wrap; gap: 8px; padding-left: 50px;">
+      <!-- Call Button -->
+      <button id="call-button"
+        style="padding: 6px 12px; border: none; background-color: #28a745; color: white; border-radius: 5px; cursor: pointer; display: none;">
+        Call
+      </button>
+
+      <!-- Mail -->
+      <button 
+        onclick="window.location.href='mailto:Shashipuchakayala1999@gmail.com'" 
+        style="padding: 6px 12px; border: none; background-color: #0078d7; color: white; border-radius: 5px; cursor: pointer;">
+        Mail
+      </button>
+
+      <!-- LinkedIn -->
+      <button 
+        onclick="window.open('https://www.linkedin.com/in/puchakayala-shashivardhan-942b3b16b/', '_blank')" 
+        style="padding: 6px 12px; border: none; background-color: #0a66c2; color: white; border-radius: 5px; cursor: pointer;">
+        LinkedIn
+      </button>
+
+      <!-- GitHub -->
+      <button 
+        onclick="window.open('https://github.com/ShashiPuchakayala', '_blank')" 
+        style="padding: 6px 12px; border: none; background-color: #333; color: white; border-radius: 5px; cursor: pointer;">
+        GitHub
+      </button>
+
+      <button 
+        onclick="window.open('https://drive.google.com/file/d/1VUtc_xucbw49CylUiEKPNDDL7grSsh-A/view?usp=sharing', '_blank')" 
+        style="padding: 6px 12px; border: none; background-color: #6f42c1; color: white; border-radius: 5px; cursor: pointer;">
+        Resume
+      </button>
+
+      <!-- Location -->
+      <!-- <button 
+        onclick="window.open('https://www.google.com/maps?q=Hyderabad,India', '_blank')" 
+        style="padding: 6px 12px; border: none; background-color: #ff5733; color: white; border-radius: 5px; cursor: pointer;">
+        Location
+      </button> -->
+
+    
+    </div>
+  </div>
+</header>
+
+<script>
+  // Detect if the device is mobile
+  const isMobile = /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+
+  const callButton = document.getElementById('call-button');
+  const contactNumber = document.getElementById('contact-number');
+
+  if (isMobile) {
+    // On mobile → show "Call" button
+    callButton.style.display = 'inline-block';
+    callButton.onclick = function() {
+      window.location.href = 'tel:8297060951';
+    };
+    contactNumber.style.display = 'none';
+  } else {
+    // On desktop → show number only
+    callButton.style.display = 'none';
+    contactNumber.style.display = 'inline';
+  }
+</script>

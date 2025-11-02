@@ -1,0 +1,13 @@
+/* Footer box */
+.app-footer {
+  max-width: 800px;             /* same as header */
+  margin: 20px auto;            /* center horizontally with spacing */
+  padding: 20px;                /* same padding as header */
+  background-color: #DBDBDB;    /* same as header */
+  color: black;
+  text-align: center;
+  border-radius: 20px;          /* same as header */
+  border-top: 2px solid rgb(158, 219, 239); /* subtle top border */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);   /* same shadow as header */
+  font-size: 1.2rem;
+}

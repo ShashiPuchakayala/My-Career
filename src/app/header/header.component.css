@@ -1,0 +1,103 @@
+/* Header box */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  max-width: 800px;
+  margin: 20px auto;
+  background-color: #DBDBDB;
+  color: black;
+  border-radius: 20px;
+  border-bottom: 2px solid rgb(158, 219, 239);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  flex-wrap: wrap; /* allow wrapping on small screens */
+}
+
+/* Left side: photo + info */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 30px; /* more space between photo and info */
+  flex-wrap: wrap; /* wrap name/contact under photo if needed */
+}
+
+/* Passport photo */
+.passport-photo {
+  width: 100px;          /* increased size */
+  height: 100px;         /* increased size */
+  border-radius: 50%;
+  object-fit: cover;
+  user-select: none;
+  -webkit-user-drag: none;
+  pointer-events: none;
+  border: 3px solid lightblue;
+}
+
+/* Info next to photo */
+.header-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* vertical centering */
+  align-items: flex-start;  /* info starts next to photo */
+}
+
+/* Name */
+.name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* Contact & location on same row */
+.contact-location {
+  display: flex;
+  gap: 25px;               /* space between contact and location */
+  font-size: 1rem;
+  color: #555;
+  align-items: center;     /* vertically align icons with text */
+}
+
+/* Right side: Resume button */
+.header-right {
+  display: flex;
+  align-items: center;
+  margin-top: 0;
+}
+
+/* Resume button styling */
+
+
+.header-right .resume-btn:hover {
+  background-color: #1565c0;
+  color: #fff;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: auto) {
+  .app-header {
+    flex-direction: column; /* stack left & right sections vertically */
+    align-items: flex-start;
+    padding: auto;
+  }
+
+  .header-left {
+    gap: 15px;
+  }
+
+  .header-info {
+    margin-top: 10px;
+    align-items: flex-start;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: flex-start;
+    margin-top: 80px;
+  }
+
+  .header-right .resume-btn {
+    padding: 6px 14px;
+  }
+}

@@ -69,10 +69,10 @@
           "options": {
             "tsConfig": "tsconfig.spec.json",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+                   {
+    "glob": "**/*",
+    "input": "public"
+  }
             ],
             "styles": [
               "src/styles.css"
